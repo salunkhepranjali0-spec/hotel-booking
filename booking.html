@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Stay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Book Your Stay</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="booking-form">
+    <form id="bookingForm">
+      <label>Full Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Email:</label>
+      <input type="email" id="email" required>
+
+      <label>Check-in Date:</label>
+      <input type="date" id="checkin" required>
+
+      <label>Check-out Date:</label>
+      <input type="date" id="checkout" required>
+
+      <label>Guests:</label>
+      <input type="number" id="guests" min="1" max="10" required>
+
+      <label>Room Type:</label>
+      <select id="roomType" required>
+        <option value="">--Select--</option>
+        <option value="Deluxe">Deluxe</option>
+        <option value="Suite">Suite</option>
+        <option value="Family">Family</option>
+      </select>
+
+      <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+    <p id="confirmation"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
